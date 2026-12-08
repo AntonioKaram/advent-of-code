@@ -1,0 +1,8 @@
+# Advent of Code asks that puzzle inputs not be shared publicly
+day*/input.txt
+.session
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
