@@ -19,6 +19,11 @@ def parse(text: str):
 
 
 def part1(data):
+    # assuming data is a list.
+    
+    print(data)
+    
+    
     return None
 
 
