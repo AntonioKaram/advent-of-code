@@ -19,13 +19,32 @@ def parse(text: str):
 
 
 def part1(data):
-    # assuming data is a list.
     
-    print(data)
+    # counters do the heavy lifting on counting occurences of each ID
+    thing_counter = Counter(data)
     
+    # top k is an available counter function, but we can also sort the keys by their counts
+    top_three = thing_counter.most_common(3)
     
-    return None
+    # get the product of those top threes
+    product = 1
+    for item, _ in top_three:
+        product *= int(item)
+
+    return product
 
 
 def part2(data):
-    return None
+    
+    # very similar to part one, but just least common instead
+    thing_counter = Counter(data)
+    
+    # most_common sorts for us, then just splice the last three
+    bottom_three = thing_counter.most_common()[:-4:-1]
+    
+    # get the product of those bottom threes
+    product = 1
+    for item, _ in bottom_three:
+        product *= int(item)
+        
+    return product
